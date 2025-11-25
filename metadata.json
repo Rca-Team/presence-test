@@ -1,0 +1,5 @@
+{
+  "name": "Presence",
+  "description": "A real-time team availability dashboard with AI-powered status suggestions and team summaries.",
+  "requestFramePermissions": []
+}
